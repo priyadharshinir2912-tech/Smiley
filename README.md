@@ -760,8 +760,8 @@ setupCanvas();
 ```
 
 ## OUTPUT
+<img width="1890" height="890" alt="Screenshot 2026-12-04 131927" src="https://github.com/user-attachments/assets/d672ed95-8e97-4a42-9ddf-8bc070cd5b9d" />
 
-<img width="1868" height="907" alt="Screenshot 2026-12-04 103055" src="https://github.com/user-attachments/assets/e776c63e-9232-4a1b-810b-ef82f265d669" />
 
 
 ## RESULT
